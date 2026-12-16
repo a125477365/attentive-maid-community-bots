@@ -1,0 +1,20 @@
+{
+  "package_id": "community/example-author/example-bot",
+  "bot_key": "community_example_author_example_bot",
+  "name": "示例 Bot",
+  "version": "0.1.0",
+  "author": "example-author",
+  "source": "community",
+  "description": "社区 Bot 包格式示例，不能直接安装",
+  "purpose": "演示社区 Bot 包结构",
+  "audience": "家庭成员",
+  "min_app_version": "1.2.18",
+  "license": "MIT",
+  "keywords": [
+    "示例"
+  ],
+  "avatar": {
+    "shape": "blob",
+    "color": "#64748b"
+  }
+}

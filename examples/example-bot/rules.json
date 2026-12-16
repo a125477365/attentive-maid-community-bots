@@ -1,0 +1,16 @@
+{
+  "purpose": "演示社区 Bot 包结构",
+  "boundaries": [
+    "不冒充官方 Bot",
+    "不索取私人数据"
+  ],
+  "default_access": {
+    "direct": [
+      "owner"
+    ],
+    "consult": [
+      "coordinator"
+    ]
+  },
+  "skill_dependencies": []
+}
