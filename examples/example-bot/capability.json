@@ -1,0 +1,39 @@
+{
+  "one_liner": "演示社区 Bot 包结构",
+  "handles": [
+    "示例问答",
+    "示例记录",
+    "示例提醒"
+  ],
+  "data_owned": [
+    {
+      "scope": "示例记录",
+      "subject": "household",
+      "readers": [
+        "owner",
+        "household"
+      ],
+      "coordinator_view": "summary"
+    }
+  ],
+  "needs_member": false,
+  "examples": [
+    {
+      "say": "示例问题",
+      "route": "问我"
+    },
+    {
+      "say": "记一条示例",
+      "route": "问我"
+    }
+  ],
+  "not_handles": [
+    "真实专业事找对应专业 Bot"
+  ],
+  "counter_examples": [],
+  "keywords": [],
+  "consent_gate": null,
+  "risk_level": "normal",
+  "priority": 45,
+  "overlaps_with": []
+}
